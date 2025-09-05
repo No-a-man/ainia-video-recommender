@@ -1,0 +1,98 @@
+[
+  {
+    "id": "A2",
+    "title": "Magic Shape Puzzle",
+    "category": "Puzzle",
+    "skills": [
+      "Pattern Recognition",
+      "Numerical"
+    ],
+    "modality": "Interactive",
+    "age_range": [
+      "5-6",
+      "7-8",
+      "9-10"
+    ],
+    "interactions": [
+      {
+        "solved": true,
+        "time_to_solve_sec": 180,
+        "hints_used": 1,
+        "mistakes": 2
+      },
+      {
+        "solved": true,
+        "time_to_solve_sec": 150,
+        "hints_used": 0,
+        "mistakes": 1
+      }
+    ]
+  },
+  {
+    "id": "A4",
+    "title": "Draw the Future City",
+    "category": "Drawing",
+    "skills": [
+      "Creativity",
+      "Pattern Recognition"
+    ],
+    "modality": "Visual",
+    "age_range": [
+      "5-6",
+      "7-8",
+      "9-10"
+    ],
+    "interactions": [
+      {
+        "solved": true,
+        "time_to_solve_sec": 200,
+        "hints_used": 0,
+        "mistakes": 0,
+        "images_created": 3,
+        "prompt_diversity": 0.62
+      }
+    ]
+  },
+  {
+    "id": "A5",
+    "title": "Forest Adventure (Audio Quest)",
+    "category": "Audio Quest",
+    "skills": [
+      "Storytelling"
+    ],
+    "modality": "Audio",
+    "age_range": [
+      "5-6",
+      "7-8",
+      "9-10"
+    ],
+    "interactions": [
+      {
+        "choices": 9,
+        "max_depth": 4,
+        "completed": true
+      }
+    ]
+  },
+  {
+    "id": "A3",
+    "title": "Why Is the Sky Blue?",
+    "category": "Q&A",
+    "skills": [
+      "Curiosity"
+    ],
+    "modality": "Conversation",
+    "age_range": [
+      "5-6",
+      "7-8",
+      "9-10"
+    ],
+    "interactions": [
+      {
+        "turns": 16,
+        "why_how_qs": 6,
+        "followups": 3
+      }
+    ]
+  }
+]
